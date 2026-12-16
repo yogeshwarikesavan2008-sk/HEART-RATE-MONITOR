@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Heart rate math (tap handling, BPM, zones, summaries) lives in `src/lib/heart-rate.ts` with tests in `src/test/heart-rate.test.ts`; pages only call it. Why: keeps the rules the app computes testable.
+- Single dark theme defined in `:root` of `src/styles.css`; there is no `.dark` block. Why: one visual direction, no theme toggle.
